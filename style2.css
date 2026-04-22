@@ -1,0 +1,68 @@
+body{
+    background: linear-gradient(135deg, #1a1a1a, #5b24c9);   
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    margin: 0;
+    padding: 30px;
+}
+
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 60px;
+    color: rgb(255, 255, 255);
+    font-size: 60px;
+}
+
+.numero{
+    margin-left: 30px;
+    margin-right: 30px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    background: rgb(37, 27, 103) ;
+    font-family: sans-serif;
+    align-items: center;
+    color: rgb(255, 255, 255);
+    border-radius: 50px;
+    box-shadow: 1px rgba(0,0,0,0.5);
+    border: 5px solid rgb(255, 255, 255);
+    padding: 50px;
+    font-size: 60px;
+    font-weight: 500px;
+ 
+}
+
+    
+
+
+.robozin{
+    border-radius: 10px;
+    height: 250px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.caminho{
+    text-decoration: none;
+}
+
+@keyframes aparecer {
+    0% {
+        opacity: 0;
+        transform: translateY(20px) scale(0.8);
+    }
+    60% {
+        opacity: 1;
+        transform: translateY(-5px) scale(1.02);
+    }
+    100% {
+        transform: translateY(0) scale(1);
+    }
+}
+
+.numero {
+    animation: aparecer 0.6s ease-out;
+}
